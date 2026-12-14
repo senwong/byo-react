@@ -2,5 +2,9 @@
   "devDependencies": {
     "parcel": "^1.12.4",
     "typescript": "^3.8.3"
+  },
+  "resolutions": {
+    "node-forge": "1.4.5",
+    "**/source-map-resolve/decode-uri-component": "file:./tools/source-map-decoder"
   }
 }
