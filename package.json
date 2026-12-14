@@ -1,6 +1,13 @@
 {
   "devDependencies": {
-    "parcel": "^1.12.4",
-    "typescript": "^3.8.3"
+    "typescript": "^3.8.3",
+    "vite": "8.4.2"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base ./"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
   }
 }
